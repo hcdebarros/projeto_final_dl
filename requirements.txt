@@ -1,0 +1,11 @@
+# Versões usadas na execução de projeto_final.ipynb (também impressas na 2ª célula)
+torch==2.14.1        # com CUDA 13.0; funciona em CPU
+torchvision==0.29.1
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.10.0
+scikit-image==0.26.0
+opencv-python==5.0.0
+pillow
+nbconvert
+ipykernel

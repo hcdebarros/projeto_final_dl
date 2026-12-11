@@ -1,0 +1,508 @@
+{
+ "versoes": {
+  "python": "3.12.10",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scikit-learn": "1.10.0",
+  "opencv": "5.0.0",
+  "dispositivo": "NVIDIA GeForce RTX 5060 Ti"
+ },
+ "rotulos": {
+  "classe": 300,
+  "conferidas": 1198,
+  "cruzamento": 30,
+  "cruzamento_concorda": 23
+ },
+ "kappa": [
+  {
+   "comparação": "Lucas Mendes × Lucas Rafael — v1, 300 fotos",
+   "n": 300,
+   "concordância": 0.75,
+   "κ legivel": 0.575,
+   "κ ilegivel": 0.514,
+   "κ nao_medidor": 0.737,
+   "κ multiclasse": 0.562
+  },
+  {
+   "comparação": "Lucas Mendes × Lucas Rafael — v1, 50 sorteadas",
+   "n": 50,
+   "concordância": 0.7,
+   "κ legivel": 0.54,
+   "κ ilegivel": 0.419,
+   "κ nao_medidor": 0.545,
+   "κ multiclasse": 0.487
+  },
+  {
+   "comparação": "Kevin (v2) × Lucas Mendes (v1) — protocolos diferentes",
+   "n": 300,
+   "concordância": 0.747,
+   "κ legivel": 0.552,
+   "κ ilegivel": 0.5,
+   "κ nao_medidor": 0.737,
+   "κ multiclasse": 0.545
+  },
+  {
+   "comparação": "Kevin (v2) × Lucas Rafael (v1) — protocolos diferentes",
+   "n": 300,
+   "concordância": 0.917,
+   "κ legivel": 0.831,
+   "κ ilegivel": 0.826,
+   "κ nao_medidor": 1.0,
+   "κ multiclasse": 0.841
+  },
+  {
+   "comparação": "Felipe Salustiano × Helder Barros — v2, 60 fotos NOVAS",
+   "n": 60,
+   "concordância": 0.933,
+   "κ legivel": 0.859,
+   "κ ilegivel": 0.853,
+   "κ nao_medidor": 1.0,
+   "κ multiclasse": 0.866
+  },
+  {
+   "comparação": "Felipe Salustiano × Lucas Mendes — v2, 60 fotos NOVAS",
+   "n": 60,
+   "concordância": 0.9,
+   "κ legivel": 0.828,
+   "κ ilegivel": 0.789,
+   "κ nao_medidor": 0.659,
+   "κ multiclasse": 0.802
+  },
+  {
+   "comparação": "Helder Barros × Lucas Mendes — v2, 60 fotos NOVAS",
+   "n": 60,
+   "concordância": 0.933,
+   "κ legivel": 0.897,
+   "κ ilegivel": 0.86,
+   "κ nao_medidor": 0.659,
+   "κ multiclasse": 0.868
+  }
+ ],
+ "dupla_v2": {
+  "leitura": [
+   {
+    "par": "Felipe Salustiano × Helder Barros",
+    "legíveis para os dois": 35,
+    "leitura idêntica": 0.9143
+   },
+   {
+    "par": "Felipe Salustiano × Lucas Mendes",
+    "legíveis para os dois": 33,
+    "leitura idêntica": 0.9394
+   },
+   {
+    "par": "Helder Barros × Lucas Mendes",
+    "legíveis para os dois": 34,
+    "leitura idêntica": 0.9118
+   }
+  ],
+  "consenso": {
+   "legivel": 36,
+   "ilegivel": 22,
+   "nao_medidor": 2
+  },
+  "unanimes": 50
+ },
+ "c4": {
+  "resumo": [
+   {
+    "conjunto": "treino",
+    "fotos": 6285,
+    "leituras": 6285,
+    "fotos_orfas": 427,
+    "medidores_identificados": 6460,
+    "registros_compostos": 554,
+    "cobertura_da_prova": 0.932
+   },
+   {
+    "conjunto": "val",
+    "fotos": 3063,
+    "leituras": 3063,
+    "fotos_orfas": 242,
+    "medidores_identificados": 3085,
+    "registros_compostos": 241,
+    "cobertura_da_prova": 0.921
+   },
+   {
+    "conjunto": "teste",
+    "fotos": 2992,
+    "leituras": 2992,
+    "fotos_orfas": 197,
+    "medidores_identificados": 3064,
+    "registros_compostos": 245,
+    "cobertura_da_prova": 0.934
+   }
+  ],
+  "auditoria": [
+   {
+    "par": "treino × val",
+    "leituras em comum": 0,
+    "medidores em comum": 0,
+    "fotos órfãs em treino": 427.0,
+    "fotos órfãs em val": 242.0,
+    "fotos órfãs em teste": 0.0
+   },
+   {
+    "par": "treino × teste",
+    "leituras em comum": 0,
+    "medidores em comum": 0,
+    "fotos órfãs em treino": 427.0,
+    "fotos órfãs em val": 0.0,
+    "fotos órfãs em teste": 197.0
+   },
+   {
+    "par": "val × teste",
+    "leituras em comum": 0,
+    "medidores em comum": 0,
+    "fotos órfãs em treino": 0.0,
+    "fotos órfãs em val": 242.0,
+    "fotos órfãs em teste": 197.0
+   }
+  ],
+  "removidas_val": 0,
+  "removidas_teste": 0,
+  "teste200_leitura_no_treino": 0,
+  "teste200_medidor_no_treino": 0,
+  "teste200_orfas": 0
+ },
+ "parametros": {
+  "total": 6329597,
+  "treinaveis_ajuste_fino": 6329597,
+  "treinaveis_extracao": 2712637,
+  "por_bloco": {
+   "features (CNN)": 3616960,
+   "rnn (BiLSTM)": 1775616,
+   "head (dígitos)": 921660,
+   "legibility": 15361
+  }
+ },
+ "d1": {
+  "ce": 2.3007,
+  "ln10": 2.3026,
+  "bce": 0.6931,
+  "ln2": 0.6931
+ },
+ "d2": {
+  "perda_final_train": 0.0,
+  "perda_eval": 0.0,
+  "acerto_eval": 1.0
+ },
+ "d3a": [
+  {
+   "modelo": "leitor profundo (CNN + BiLSTM)",
+   "val: exata vs CSV": 0.3906,
+   "val: por dígito vs CSV": 0.696,
+   "teste: exata (legíveis, humano)": 0.6146,
+   "teste: por dígito": 0.8785
+  },
+  {
+   "modelo": "baseline: HOG + regressão logística",
+   "val: exata vs CSV": 0.001,
+   "val: por dígito vs CSV": 0.3311,
+   "teste: exata (legíveis, humano)": 0.0,
+   "teste: por dígito": 0.3299
+  }
+ ],
+ "d3b": [
+  {
+   "conjunto": "val",
+   "triagem": "MobileNetV3 extração + cabeça linear",
+   "F1 legível × não": 0.7443,
+   "recall legível": 0.7778,
+   "precisão legível": 0.7148,
+   "não-legível que passou como legível": 0.2793
+  },
+  {
+   "conjunto": "val",
+   "triagem": "baseline: histograma + Laplaciano (LR)",
+   "F1 legível × não": 0.4912,
+   "recall legível": 0.4242,
+   "precisão legível": 0.5833,
+   "não-legível que passou como legível": 0.2703
+  },
+  {
+   "conjunto": "val",
+   "triagem": "pipeline final (detector + cabeça de ilegível)",
+   "F1 legível × não": 0.8571,
+   "recall legível": 0.9091,
+   "precisão legível": 0.8108,
+   "não-legível que passou como legível": 0.1892
+  },
+  {
+   "conjunto": "teste",
+   "triagem": "MobileNetV3 extração + cabeça linear",
+   "F1 legível × não": 0.8366,
+   "recall legível": 0.9091,
+   "precisão legível": 0.7758,
+   "não-legível que passou como legível": 0.2549
+  },
+  {
+   "conjunto": "teste",
+   "triagem": "baseline: histograma + Laplaciano (LR)",
+   "F1 legível × não": 0.5263,
+   "recall legível": 0.4545,
+   "precisão legível": 0.625,
+   "não-legível que passou como legível": 0.2647
+  },
+  {
+   "conjunto": "teste",
+   "triagem": "pipeline final (detector + cabeça de ilegível)",
+   "F1 legível × não": 0.8235,
+   "recall legível": 0.8485,
+   "precisão legível": 0.8,
+   "não-legível que passou como legível": 0.2059
+  }
+ ],
+ "e1": {
+  "T": 1.4964,
+  "tabela": [
+   {
+    "conjunto": "validação (vs CSV, não ilegíveis)",
+    "temperatura": "antes (T = 1)",
+    "n": 601,
+    "ECE": 0.0953,
+    "IC 95% (bootstrap)": "[0.066, 0.130]",
+    "confiança média": 0.6876,
+    "acerto": 0.5923
+   },
+   {
+    "conjunto": "validação (vs CSV, não ilegíveis)",
+    "temperatura": "depois (T = 1.50)",
+    "n": 601,
+    "ECE": 0.0694,
+    "IC 95% (bootstrap)": "[0.047, 0.107]",
+    "confiança média": 0.5572,
+    "acerto": 0.5923
+   },
+   {
+    "conjunto": "teste (legíveis, vs humano)",
+    "temperatura": "antes (T = 1)",
+    "n": 96,
+    "ECE": 0.1246,
+    "IC 95% (bootstrap)": "[0.103, 0.220]",
+    "confiança média": 0.7219,
+    "acerto": 0.6146
+   },
+   {
+    "conjunto": "teste (legíveis, vs humano)",
+    "temperatura": "depois (T = 1.50)",
+    "n": 96,
+    "ECE": 0.1196,
+    "IC 95% (bootstrap)": "[0.091, 0.204]",
+    "confiança média": 0.592,
+    "acerto": 0.6146
+   }
+  ]
+ },
+ "e2": {
+  "tabela": [
+   {
+    "τ": 0.7,
+    "fotos": "todas (200)",
+    "aceitas": 56,
+    "cobertura das legíveis": 0.5729,
+    "erro de leitura": 0.1429,
+    "confirmadas": 43,
+    "falso confirmado": 0.0698,
+    "divergências": 13,
+    "divergências reais": 8,
+    "IC 95% cobertura": "[0.47, 0.67]",
+    "IC 95% falso confirmado": "[0.00, 0.16]"
+   },
+   {
+    "τ": 0.9,
+    "fotos": "todas (200)",
+    "aceitas": 30,
+    "cobertura das legíveis": 0.3125,
+    "erro de leitura": 0.0333,
+    "confirmadas": 28,
+    "falso confirmado": 0.0,
+    "divergências": 2,
+    "divergências reais": 1,
+    "IC 95% cobertura": "[0.22, 0.41]",
+    "IC 95% falso confirmado": "[0.00, 0.00]"
+   }
+  ],
+  "cumpre": []
+ },
+ "reconferencia": {
+  "fotos": 3,
+  "erro_do_modelo": 1,
+  "confirmadas": 43,
+  "falso_confirmado_corrigido": 0.0233
+ },
+ "e2b": {
+  "tau": 0.7,
+  "tabela": {
+   "ilegível": {
+    "Analista: leitura suspeita": 11,
+    "Divergência": 1,
+    "Impedimento: ilegível": 92,
+    "Leitura confirmada": 0
+   },
+   "legível, CSV certo": {
+    "Analista: leitura suspeita": 25,
+    "Divergência": 3,
+    "Impedimento: ilegível": 5,
+    "Leitura confirmada": 40
+   },
+   "legível, CSV errado": {
+    "Analista: leitura suspeita": 6,
+    "Divergência": 9,
+    "Impedimento: ilegível": 5,
+    "Leitura confirmada": 3
+   }
+  },
+  "falsos_confirmados": [
+   "PSP_EXTRATLEITIMPL_030726_0121_20000000004153011394_000.jpg",
+   "PSP_EXTRATLEITIMPL_030726_0121_20000000014653004086_000.jpg",
+   "PSP_EXTRATLEITIMPL_210526_0335_20000000008002970527_000.jpg"
+  ]
+ },
+ "a3": {
+  "r1_0307": 1.0,
+  "tabela": [
+   {
+    "τ": 0.7,
+    "r1 P(detectar | legível)": 0.9904,
+    "r2 P(não ilegível | legível, detectado)": 0.8958,
+    "r3 P(conf ≥ τ | ..., não ilegível)": 0.6395,
+    "r4 P(leitura certa | aceita, legível)": 0.8727,
+    "cobertura r1·r2·r3": 0.5674,
+    "legíveis lidas certo r1·r2·r3·r4": 0.4952
+   },
+   {
+    "τ": 0.9,
+    "r1 P(detectar | legível)": 0.9904,
+    "r2 P(não ilegível | legível, detectado)": 0.8958,
+    "r3 P(conf ≥ τ | ..., não ilegível)": 0.3488,
+    "r4 P(leitura certa | aceita, legível)": 0.9667,
+    "cobertura r1·r2·r3": 0.3095,
+    "legíveis lidas certo r1·r2·r3·r4": 0.2992
+   }
+  ]
+ },
+ "v3": {
+  "fotos (jpg) nos 4 lotes": 12340,
+  "registros nos CSVs": 13669,
+  "registros com foto": 11474,
+  "registros sem foto": 2195,
+  "registros cuja foto não existe": 0,
+  "nomes de foto duplicados nos CSVs": 0,
+  "fotos órfãs (jpg sem registro)": 866,
+  "órfãs cujo id de leitura existe no CSV": 0,
+  "registros com medidor composto A/B": 1316
+ },
+ "v4_humano": {
+  "transcritas": 59,
+  "tabela": {
+   "apontou divergência": {
+    "display mostra 0: registro CERTO": 1,
+    "display ≠ 0: DIVERGÊNCIA real": 10,
+    "não legível (empate)": 0,
+    "não legível (ilegivel)": 0,
+    "não legível (nao_medidor)": 0,
+    "All": 11
+   },
+   "ilegível": {
+    "display mostra 0: registro CERTO": 9,
+    "display ≠ 0: DIVERGÊNCIA real": 1,
+    "não legível (empate)": 0,
+    "não legível (ilegivel)": 12,
+    "não legível (nao_medidor)": 0,
+    "All": 22
+   },
+   "leitura suspeita": {
+    "display mostra 0: registro CERTO": 10,
+    "display ≠ 0: DIVERGÊNCIA real": 3,
+    "não legível (empate)": 0,
+    "não legível (ilegivel)": 1,
+    "não legível (nao_medidor)": 0,
+    "All": 14
+   },
+   "leu 0 (confirma)": {
+    "display mostra 0: registro CERTO": 4,
+    "display ≠ 0: DIVERGÊNCIA real": 0,
+    "não legível (empate)": 0,
+    "não legível (ilegivel)": 0,
+    "não legível (nao_medidor)": 0,
+    "All": 4
+   },
+   "sem leitura (display não detectado)": {
+    "display mostra 0: registro CERTO": 0,
+    "display ≠ 0: DIVERGÊNCIA real": 0,
+    "não legível (empate)": 1,
+    "não legível (ilegivel)": 4,
+    "não legível (nao_medidor)": 3,
+    "All": 8
+   },
+   "All": {
+    "display mostra 0: registro CERTO": 24,
+    "display ≠ 0: DIVERGÊNCIA real": 14,
+    "não legível (empate)": 1,
+    "não legível (ilegivel)": 17,
+    "não legível (nao_medidor)": 3,
+    "All": 59
+   }
+  },
+  "divergencias_reais": 14,
+  "pipeline_acertou": 9,
+  "pipeline_apontou": 11,
+  "apontou_reais": 10
+ },
+ "v4": {
+  "zeros_com_foto": 227,
+  "status_zeros": {
+   "leitura suspeita": 79,
+   "ilegível": 75,
+   "leitura aceita": 44,
+   "sem leitura (display não detectado)": 29
+  },
+  "status_controle": {
+   "ilegível": 77,
+   "leitura aceita": 61,
+   "leitura suspeita": 46,
+   "sem leitura (display não detectado)": 43
+  },
+  "candidatas": 32
+ },
+ "curva_dados": [
+  [
+   50,
+   0.7117,
+   0.0281
+  ],
+  [
+   100,
+   0.7432,
+   0.0264
+  ],
+  [
+   135,
+   0.7334,
+   0.0026
+  ]
+ ],
+ "latencia": [
+  {
+   "index": "leitor (1 recorte)",
+   "p50 (ms)": 11.6631,
+   "p95 (ms)": 15.6807,
+   "min por 3.100 fotos (p50)": 0.6026
+  },
+  {
+   "index": "detector de display (lado menor 480)",
+   "p50 (ms)": 1607.1605,
+   "p95 (ms)": 1675.4221,
+   "min por 3.100 fotos (p50)": 83.0366
+  },
+  {
+   "index": "detector de serial (lado menor 800)",
+   "p50 (ms)": 2861.7564,
+   "p95 (ms)": 2911.5947,
+   "min por 3.100 fotos (p50)": 147.8574
+  }
+ ]
+}

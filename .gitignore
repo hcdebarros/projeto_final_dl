@@ -1,0 +1,10 @@
+saidas/
+*.jpg
+*.jpeg
+*.png
+*.html
+__pycache__/
+.ipynb_checkpoints/
+
+# ids.csv contem numero de medidor do cliente
+rotulos/ids.csv
